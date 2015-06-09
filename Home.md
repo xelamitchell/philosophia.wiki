@@ -29,7 +29,7 @@ The Beyond is an infinite stark darkness of pure possibility. However, without a
 However, within this chaos there is much possibility for those with enough knowledge and courage to seek forgotten secrets, and while the Beyond seems stark and bleak, quite a few dangerous beings call it home.
 
 ## Constructs
-Constructs are solidified areas of the Beyond where Forms dwell. They tend to be more stable than the ephemeral and ever-changing chaos that is the Beyond. When a group of Forms join together they can found these cities which are defined by the common consensus of the given group. Constructs change and evolve based on those who call the Construct their home.
+Constructs are solidified areas of the Beyond where Forms dwell. They tend to be more stable than the ephemeral and ever-changing chaos that is the Beyond. When a group of Forms join together they can found these cities which are defined by the common consensus of the given group. Constructs change and evolve based on the ethics, ideas and political theories of those who call the Construct their home.
 ## Imperfects
 Death can be a traumatic experience and some do not pass through the pale peacefully. Sometimes the crossing over can scar a person deeply, enough that they carry this burden on with them. These individuals are normally called Irregulars or Imperfects as they (normally) do not resemble a Platonic Solid but possess a myriad of shapes.
 
