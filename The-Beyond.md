@@ -13,3 +13,5 @@ The Beyond is a series of interconnected roads and areas which constantly shift 
 Death can be a traumatic experience and some do not pass through the pale peacefully. Sometimes the crossing over can scar a person deeply, enough that they carry this burden on with them. These individuals are normally called Irregulars or Imperfects as they (normally) do not resemble a Platonic Solid but possess a myriad of shapes.
 
 They tend to shun the societies of Forms and live exclusively within the Mazes of the Beyond (which has also earned them the moniker Minotaurs) sometimes forming their own communities or living by themselves. They are considered insane and can be violent.
+
+[[Noumena]]
