@@ -2,7 +2,8 @@ There is a great gulf separating life and death.
 
 The Beyond is an infinite stark darkness of pure possibility. However, without agency, this possibility shifts and changes without apparent rhyme or reason. Few roads within the Beyond are constant, appearing and disappearing with no design.
 
-However, within this chaos there is much possibility for those with enough knowledge and courage to seek forgotten secrets, and while the Beyond seems stark and bleak, quite a few dangerous beings call it home.
+However, within this chaos there is much possibility for those with enough knowledge and courage to seek forgotten secrets, and while the Beyond seems stark and bleak, quite a few dangerous beings call it home. But beware for
+> Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you. (Friedrich Nietzsche)
 
 ## Constructs
 Constructs are solidified areas of the Beyond where Forms dwell. They tend to be more stable than the ephemeral and ever-changing chaos that is the Beyond. When a group of Forms join together they can found these cities which are defined by the common consensus of the given group. Constructs change and evolve based on the ethics, ideas and political theories of those who call the Construct their home.
