@@ -1,1 +1,15 @@
-The Beyond
+There is a great gulf separating life and death. In _Phaedo_ Plato write:
+> "I am afraid that other people do not realize that the one aim of those who practice philosophy in the proper manner is to practice for dying and death."
+
+The Beyond is an infinite stark darkness of pure possibility. However, without agency, this possibility shifts and changes without apparent rhyme or reason. Few roads within the Beyond are constant, appearing and disappearing with no design.
+
+However, within this chaos there is much possibility for those with enough knowledge and courage to seek forgotten secrets, and while the Beyond seems stark and bleak, quite a few dangerous beings call it home.
+
+## Constructs
+Constructs are solidified areas of the Beyond where Forms dwell. They tend to be more stable than the ephemeral and ever-changing chaos that is the Beyond. When a group of Forms join together they can found these cities which are defined by the common consensus of the given group. Constructs change and evolve based on the ethics, ideas and political theories of those who call the Construct their home.
+## The Maze
+The Beyond is a series of interconnected roads and areas which constantly shift and change. No two trips to the far reaches of the Beyond are ever the same. Sometimes wanderers may find what appears to be interconnected chambers which have been commonly called Mazes. These might be the homes of particularly powerful Minotaurs or even entities yet unknown.
+## Imperfects
+Death can be a traumatic experience and some do not pass through the pale peacefully. Sometimes the crossing over can scar a person deeply, enough that they carry this burden on with them. These individuals are normally called Irregulars or Imperfects as they (normally) do not resemble a Platonic Solid but possess a myriad of shapes.
+
+They tend to shun the societies of Forms and live exclusively within the Mazes of the Beyond (which has also earned them the moniker Minotaurs) sometimes forming their own communities or living by themselves. They are considered insane and can be violent.
