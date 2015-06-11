@@ -1,5 +1,5 @@
 # Arguments
-An Argument is the combat system within the Beyond. In an Argument Forms literally use ideas to impact each other and the environments around him.
+An Argument is the combat system within the Beyond. In an Argument Forms literally use ideas to impact each other and their environment.
 ## Dialectic
 ### Thesis
 The opening Argument (an attack) is considered the Thesis.
