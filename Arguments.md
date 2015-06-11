@@ -1,4 +1,3 @@
-# Arguments
 An Argument is the combat system within the Beyond. In an Argument Forms literally use ideas to impact each other and their environment.
 ## Dialectic
 ### Thesis
