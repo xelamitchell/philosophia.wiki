@@ -1,1 +1,3 @@
-Attributes
+## Knowledge
+## Reality
+## Willpower
