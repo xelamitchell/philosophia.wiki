@@ -1,5 +1,4 @@
-There is a great gulf separating life and death. In _Phaedo_ Plato write:
-> "I am afraid that other people do not realize that the one aim of those who practice philosophy in the proper manner is to practice for dying and death."
+There is a great gulf separating life and death.
 
 The Beyond is an infinite stark darkness of pure possibility. However, without agency, this possibility shifts and changes without apparent rhyme or reason. Few roads within the Beyond are constant, appearing and disappearing with no design.
 
