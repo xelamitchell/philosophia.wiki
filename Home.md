@@ -7,6 +7,4 @@ Philosophia is an RPG-style text-based MUD.
 ## Concepts
 * [[Forms]]
 * [[The Beyond]]
-  * Constructs
-  * The Maze
-  * Imperfects
+
