@@ -11,6 +11,7 @@ Is the Antithesis the same Style of argumentation used in the thesis (e.g. Logic
 ### Synthesis
 An Antithesis is only able to defend against a Thesis, but Synthesis can work as a counter, adding a special effect either to the Thesis or Antithesis.
 ## Style
+The Style identifies a school or type of Dialectic used. Specific styles cause different effects in combat.
 ### Logical
 ### Emotional
 ### Metaphysical
