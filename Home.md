@@ -4,6 +4,6 @@ Philosophia is a game based on concepts of Philosophy. Players will be able to e
 
 Philosophia is an RPG-style text-based MUD.
 
-[[Forms]]
-
-[[The Beyond]]
+## Concepts
+* [[Forms]]
+* [[The Beyond]]
