@@ -22,10 +22,7 @@ Symbols can be improved if the Form invests itself into it. An improved Symbol i
 Are one-use Symbols. Cheaper to find and do not require the investment Symbols normally do.
 ### Platonics
 These are unique Symbols which represent a specific concept. There is only ever a single Platonic of a given concept. For example, there is only one Platonic Symbol of the Good, or the Platonic Symbol of the Beautiful. These are major artifacts which should result from huge quests. A Form is only able to possess one Platonic Symbol at a time and must pass it on if he desires to take up a different Platonic Symbol.
-## Combat
-Forms literally employ ideas when in a conflict situation. Combat is based on the principles of the [Dialectic Method](http://en.wikipedia.org/wiki/Dialectic) based on Thesis (attack), Antithesis (defense) and Synthesis (counterattack).
-
-There are different styles of argumentation: Logical, Epistemological, Solipsistic, Sophistry, etc... Each one is specialised in dealing specific effects.
+[Arguments]
 # The Beyond
 There is a great gulf separating life and death. In _Phaedo_ Plato write:
 > "I am afraid that other people do not realize that the one aim of those who practice philosophy in the proper manner is to practice for dying and death."
