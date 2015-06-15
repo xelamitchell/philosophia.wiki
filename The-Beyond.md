@@ -5,8 +5,6 @@ The Beyond is an infinite stark metaphysical darkness of pure possibility. Howev
 However, within this chaos there is much possibility for those with enough knowledge and courage to seek forgotten secrets, and while the Beyond seems stark and bleak, quite a few dangerous beings call it home. But beware for
 > Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long enough into an abyss, the abyss will gaze back into you. (Friedrich Nietzsche)
 
-## Constructs
-Constructs are solidified areas of the Beyond where Forms dwell. They tend to be more stable than the ephemeral and ever-changing chaos that is the Beyond. When a group of Forms join together they can found these cities which are defined by the common consensus of the given group. Constructs change and evolve based on the ethics, ideas and political theories of those who call the Construct their home.
 ## The Maze
 The Beyond is a series of interconnected roads and areas which constantly shift and change. No two trips to the far reaches of the Beyond are ever the same. Sometimes wanderers may find what appears to be interconnected chambers which have been commonly called Mazes. These might be the homes of particularly powerful Minotaurs or even entities yet unknown.
 ## Imperfects
